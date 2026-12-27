@@ -1,46 +1,286 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Byte coin shop</title>
-</head>
-<body>
-     <!-- Header & Nav -->
-    <header>
-      <nav class="navbar">
-        <a href="#Hero" class="nav-logo">Kazapixel</a>
-        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
-        <label for="menu-toggle" class="hamburger" aria-label="Buka menu navigasi">
-          <span class="bar"></span>
-          <span class="bar"></span>
-          <span class="bar"></span>
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KazaPixel — Toko Byte Coin Pixel Worlds Terpercaya</title>
+    <meta name="description" content="KazaPixel menyediakan jual beli Byte Coin game Pixel Worlds dengan proses cepat, rate transparan, dan trade aman." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a href="#konten-utama" class="skip-link">Loncat ke konten utama</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand" aria-label="KazaPixel Beranda">
+          <span class="brand-text">
+            <span class="brand-name">Kaza<span>Pixel</span></span>
+            <span class="brand-sub">Byte Coin Store</span>
+          </span>
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Buka atau tutup menu navigasi" />
+        <label for="nav-toggle" class="hamburger" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
         </label>
-        <ul class="nav-menu" id="nav-menu">
-          <li><a href="#Hero" class="nav-link">Home</a></li>
-          <li><a href="#About" class="nav-link">About</a></li>
-          <li><a href="#Menu" class="nav-link">Menu</a></li>
-          <li><a href="#Pesan" class="nav-link">Pesan</a></li>
-        </ul>
-      </nav>
+
+        <nav class="nav-menu" aria-label="Navigasi Utama">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="layanan.html" class="nav-link">Layanan</a></li>
+            <li><a href="harga.html" class="nav-link">Harga</a></li>
+            <li><a href="kontak.html" class="nav-link">Kontak</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
-    <!-- Main -->
-    <main>
-      <!-- Hero -->
-      <section id="Hero" class="Hero" aria-labelledby="hero-heading">
-        <div class="hero-content">
-          <h1 id="hero-heading">Kazapixel</h1>
-          <p>Toko byte coin serta penjualannya, disini kamu bisa membeli byte coin dengan harga yang murah dan terjangkau.</p>
-          <div class="hero-actions">
-            <a href="#Menu" class="btn-primary">Menu</a>
-            <a href="#Pesan" class="btn-secondary">Pesan Sekarang</a>
+    <main id="konten-utama">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="kicker"><span class="status-dot" aria-hidden="true"></span> Toko Online • Pixel Worlds Exchange Ready</p>
+            <h1 id="hero-title" class="hero-title">Top Up <em>Byte Coin</em> Cepat & Aman di KazaPixel.</h1>
+            <p class="hero-desc">Isi stok Byte Coin (BC) untuk kebutuhan trading di PWE, bangun world impian, atau borong item langka di Pixel Worlds. Transaksi face-to-face transparan tanpa ribet</p>
+            <div class="btn-group">
+              <a href="harga.html" class="btn btn-primary">Lihat Daftar Harga</a>
+              <a href="layanan.html" class="btn btn-secondary">Cara Transaksi</a>
+            </div>
+            <div class="hero-meta">
+              <span><strong>World Trade:</strong> RANDOM WORLD</span>
+              <span><strong>Min. Order:</strong> 10.000 BC</span>
+              <span><strong>Estimasi:</strong> 3–10 Menit</span>
+            </div>
+          </div>
+
+          <aside class="ledger-card" aria-label="Ringkasan Stok dan Rate Hari Ini">
+            <div class="ledger-head">
+              <span>Stok Toko</span>
+              <span class="badge badge-emerald">Open</span>
+            </div>
+            <div class="ledger-body">
+              <dl>
+                <div class="ledger-stat">
+                  <dt>Sisa Stok Byte Coin</dt>
+                  <dd class="highlight">5.450.000 BC</dd>
+                </div>
+                <div class="ledger-stat">
+                  <dt>Rate Eceran (per 10k BC)</dt>
+                  <dd>Rp 20.000</dd>
+                </div>
+                <div class="ledger-stat">
+                  <dt>Rate Grosir (≥ 500k BC)</dt>
+                  <dd>Rp 18.000</dd>
+                </div>
+                <div class="ledger-stat">
+                  <dt>Metode Kirim Utama</dt>
+                  <dd>F2F Trade / PWE</dd>
+                </div>
+              </dl>
+              <a href="kontak.html" class="btn btn-primary btn-full">Order Sekarang</a>
+            </div>
+            <div class="ledger-foot">
+              <span>Pembayaran: QRIS, Bank, E-Wallet</span>
+              <span>Update: <time datetime="2026-12-26">26 Des 2026</time></span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Statistik Toko">
+        <div class="container">
+          <div class="trust-list">
+            <div class="trust-item">
+              <span class="trust-value">1.800+</span>
+              <span class="trust-label">Transaksi BC terselesaikan</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-value">± 5 Menit</span>
+              <span class="trust-label">Rata-rata waktu masuk setelah lunas</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-value">08:00–22:00</span>
+              <span class="trust-label">Jam operasional WIB setiap hari</span>
+            </div>
           </div>
         </div>
-        <!-- Foto pada Hero -->
-        <figure class="hero-media">
-          <img src="Kaza.webp" alt="Foto profil Kazapixel" width="380" height="380" loading="eager" />
-        </figure>
       </section>
-</body>
+
+      <section class="section" aria-labelledby="paket-populer-title">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 id="paket-populer-title" class="section-title">Paket Paling Dicari</h2>
+              <p class="section-sub">harga paket Byte Coin siap kirim. Semakin besar nominal pembelian, semakin hemat biaya per 10.000 BC</p>
+            </div>
+            <a href="harga.html" class="btn btn-secondary">Semua Paket & Tabel</a>
+          </div>
+
+          <div class="grid-3">
+            <article class="card">
+              <div class="card-top">
+                <span class="badge">Pemula</span>
+                <span class="mono">01</span>
+              </div>
+              <h3 class="coin-amount">50.000 <span>BC</span></h3>
+              <div>
+                <p class="price-tag">Rp 100.000</p>
+                <p class="price-unit">Setara Rp 20.000 / 10.000 BC</p>
+              </div>
+              <ul class="feature-list">
+                <li>Cocok untuk beli starter gear & lock</li>
+                <li>Trade langsung di RANDOM WORLD</li>
+                <li>Konfirmasi cepat via WhatsApp</li>
+              </ul>
+              <div class="card-footer">
+                <span class="badge badge-emerald">Ready</span>
+                <a href="kontak.html" class="btn btn-secondary">Pilih</a>
+              </div>
+            </article>
+
+            <article class="card card-featured">
+              <div class="card-top">
+                <span class="badge badge-gold">Terlaris</span>
+                <span class="mono">02</span>
+              </div>
+              <h3 class="coin-amount">250.000 <span>BC</span></h3>
+              <div>
+                <p class="price-tag">Rp 500.000</p>
+                <p class="price-unit">Setara Rp 20.000 / 10.000 BC</p>
+              </div>
+              <ul class="feature-list">
+                <li>Ideal untuk flip item di PWE</li>
+                <li>Bisa split trade / via order PWE</li>
+                <li>Prioritas antrean admin shift</li>
+              </ul>
+              <div class="card-footer">
+                <span class="badge badge-emerald">Ready</span>
+                <a href="kontak.html" class="btn btn-primary">Pesan Paket</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="badge badge-rust">Grosir</span>
+                <span class="mono">03</span>
+              </div>
+              <h3 class="coin-amount">1.000.000 <span>BC</span></h3>
+              <div>
+                <p class="price-tag">Rp 1.800.000</p>
+                <p class="price-unit">Setara Rp 18.000 / 10.000 BC</p>
+              </div>
+              <ul class="feature-list">
+                <li>Wajib bukti screenshot trade aman</li>
+                <li>Bisa rekber / split bertahap</li>
+              </ul>
+              <div class="card-footer">
+                <span class="badge badge-emerald">Terbatas</span>
+                <a href="kontak.html" class="btn btn-secondary">Pilih</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" aria-labelledby="alur-singkat-title">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 id="alur-singkat-title" class="section-title">3 Langkah Dapat Byte Coin</h2>
+              <p class="section-sub">Proses ringkas dari pilih nominal sampai Byte Coin masuk ke akun Pixel Worlds kamu</p>
+            </div>
+          </div>
+
+          <div class="grid-3">
+            <article class="step-card">
+              <span class="card-num">LANGKAH 01</span>
+              <h3>Pilih Paket & Kirim IGN</h3>
+              <p>Tentukan jumlah Byte Coin di halaman harga, lalu kirim In-Game Name (IGN) serta nama world pertemuan ke admin</p>
+            </article>
+
+            <article class="step-card">
+              <span class="card-num">LANGKAH 02</span>
+              <h3>Bayar & Verifikasi</h3>
+              <p>Selesaikan pembayaran lewat QRIS, transfer bank, atau e-wallet sesuai total tagihan. Kirim bukti transfer ke admin</p>
+            </article>
+
+            <article class="step-card">
+              <span class="card-num">LANGKAH 03</span>
+              <h3>Terima BC di Dalam Game</h3>
+              <p>Masuk ke random world untuk face-to-face trade. Cek jumlah BC sebelum menekan tombol Accept</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-label="Ajakan Pemesanan">
+        <div class="container">
+          <div class="cta-band">
+            <div>
+              <h2>Butuh Stok Custom atau Borongan?</h2>
+              <p>Hubungi admin KazaPixel untuk menanyakan ketersediaan stok terkini, negosiasi rate grosir, atau jadwal trade sesuai waktu luangmu</p>
+            </div>
+            <div class="btn-group">
+              <a href="kontak.html" class="btn btn-primary">Hubungi Admin</a>
+              <a href="about.html" class="btn btn-secondary">Tentang Kami</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a href="index.html" class="brand">
+              <span class="brand-text">
+                <span class="brand-name">Kaza<span>Pixel</span></span>
+                <span class="brand-sub">Byte Coin Store</span>
+              </span>
+            </a>
+            <p class="footer-desc">Toko independen jual beli Byte Coin untuk pemain Pixel Worlds di Indonesia. Transparan, cepat, dan ramah pemula</p>
+          </div>
+
+          <div class="footer-col">
+            <h3>Navigasi</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="layanan.html">Layanan</a></li>
+              <li><a href="harga.html">Harga</a></li>
+              <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Info Trade</h3>
+            <ul class="footer-links">
+              <li>World: <span class="mono">RANDOM WORLD</span></li>
+              <li>Jam: 08:00–22:00 WIB</li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Pembayaran</h3>
+            <ul class="footer-links">
+              <li>QRIS (Semua Bank)</li>
+              <li>BCA & Mandiri</li>
+              <li>DANA / OVO / GoPay</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 KazaPixel</p>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>
