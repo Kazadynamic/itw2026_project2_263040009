@@ -1,11 +1,224 @@
-<link rel="stylesheet" href="css/style.css" />
-<main>
-  <section id="About" class="about-section" aria-labelledby="about-heading">
-    <h2 id="about-heading">About Me</h2>
-    <div class="about-list">
-      <article class="about-card">
-        <h3>Me</h3>
-      </article>
-    </div>
-  </section>
-</main>
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tentang Kami — KazaPixel</title>
+    <meta name="description" content="Kenali KazaPixel, komunitas dan toko independen penyedia Byte Coin Pixel Worlds yang mengutamakan keamanan trade." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a href="#konten-utama" class="skip-link">Loncat ke konten utama</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand" aria-label="KazaPixel Beranda">
+          <span class="brand-text">
+            <span class="brand-name">Kaza<span>Pixel</span></span>
+            <span class="brand-sub">Byte Coin Store</span>
+          </span>
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Buka atau tutup menu navigasi" />
+        <label for="nav-toggle" class="hamburger" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <nav class="nav-menu" aria-label="Navigasi Utama">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link active" aria-current="page">About</a></li>
+            <li><a href="layanan.html" class="nav-link">Layanan</a></li>
+            <li><a href="harga.html" class="nav-link">Harga</a></li>
+            <li><a href="kontak.html" class="nav-link">Kontak</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="konten-utama">
+      <section class="page-hero">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">About</span>
+          </nav>
+          <h1 class="page-title">Tentang KazaPixel</h1>
+          <p class="page-lead">Berawal dari pemain Pixel Worlds yang gemar trading di PWE, kini menjadi tempat jual beli Byte Coin yang rapi, jelas, dan jujur</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split-asymmetric">
+          <article class="prose">
+            <h2>Dari Trading Harian Menjadi Toko Tepercaya</h2>
+            <p><strong>KazaPixel</strong> didirikan untuk menjawab masalah klasik pemain Pixel Worlds di Indonesia: susahnya mencari penjual Byte Coin yang benar-benar fast-response, punya stok riil, dan tidak memasang harga tersembunyi</p>
+            <h2>Prinsip Transaksi Kami</h2>
+            <p>
+              Setiap transaksi selalu dicatat dengan nomor pesanan, nominal Byte Coin, IGN pembeli, dan dokumentasi tangkapan layar saat proses trade berlangsung. Jika terjadi antrean panjang atau stok habis sementara, admin akan mengabari
+              di awal sebelum kamu mentransfer dana
+            </p>
+          </article>
+
+          <aside class="fact-box" aria-label="Profil Singkat Toko">
+            <h3>Fakta Toko</h3>
+            <dl class="fact-list">
+              <div>
+                <dt>Nama Toko</dt>
+                <dd>KazaPixel</dd>
+              </div>
+              <div>
+                <dt>Game</dt>
+                <dd>Pixel Worlds</dd>
+              </div>
+              <div>
+                <dt>Produk Utama</dt>
+                <dd>Byte Coin (BC)</dd>
+              </div>
+              <div>
+                <dt>Berdiri Sejak</dt>
+                <dd>2023</dd>
+              </div>
+              <div>
+                <dt>World Utama</dt>
+                <dd>KAZAPIXEL</dd>
+              </div>
+              <div>
+                <dt>Domisili Admin</dt>
+                <dd>Jakarta Utara, ID</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section section-alt" aria-labelledby="nilai-title">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 id="nilai-title" class="section-title">Kenapa Memilih Kami?</h2>
+              <p class="section-sub">Tiga standar layanan yang kami pegang untuk setiap pesanan eceran maupun grosir</p>
+            </div>
+          </div>
+
+          <div class="grid-3">
+            <article class="step-card">
+              <span class="card-num">01 / AMAN</span>
+              <h3>Tanpa Login Akun</h3>
+              <p>Cukup berikan IGN dan temui admin di world trade. Akun kamu tetap 100% berada dalam kendalimu sendiri</p>
+            </article>
+
+            <article class="step-card">
+              <span class="card-num">02 / TRANSPARAN</span>
+              <h3>Harga Sesuai Tabel</h3>
+              <p>Nominal yang kamu lihat di halaman harga adalah harga final. Tidak ada biaya tambahan mendadak saat pembayaran</p>
+            </article>
+
+            <article class="step-card">
+              <span class="card-num">03 / DOKUMENTASI</span>
+              <h3>Bukti Trade Lengkap</h3>
+              <p>Setiap serah terima Byte Coin disertai screenshot layar konfirmasi trade agar kedua belah pihak merasa tenang</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="tim-title">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 id="tim-title" class="section-title">Admin Bertugas</h2>
+              <p class="section-sub">Pastikan kamu hanya bertransaksi dengan akun IGN resmi di bawah ini untuk menghindari peniru</p>
+            </div>
+          </div>
+
+          <div class="grid-3">
+            <article class="card">
+              <div class="admin-head">
+                <div class="admin-avatar" aria-hidden="true">KZ</div>
+                <div>
+                  <h3>Kaza</h3>
+                  <p class="price-unit">Owner & Grosir</p>
+                </div>
+              </div>
+              <p class="feature-list"><span>Menangani pesanan ≥ 250.000 BC, rekber, dan stok harian</span></p>
+              <div class="card-footer">
+                <span class="mono">Shift: 08:00–17:00 WIB</span>
+                <span class="badge badge-emerald">Utama</span>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="admin-head">
+                <div class="admin-avatar" aria-hidden="true">RX</div>
+                <div>
+                  <h3>Michael</h3>
+                  <p class="price-unit">Admin Eceran</p>
+                </div>
+              </div>
+              <p class="feature-list"><span>Menangani transaksi cepat paket 10.000–250.000 BC di world utama</span></p>
+              <div class="card-footer">
+                <span class="mono">Shift: 15:00–23:00 WIB</span>
+                <span class="badge badge-gold">Sore/Malam</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a href="index.html" class="brand">
+              <span class="brand-text">
+                <span class="brand-name">Kaza<span>Pixel</span></span>
+                <span class="brand-sub">Byte Coin Store</span>
+              </span>
+            </a>
+            <p class="footer-desc">Toko independen jual beli Byte Coin untuk pemain Pixel Worlds di Indonesia. Transparan, cepat, dan ramah pemula</p>
+          </div>
+
+          <div class="footer-col">
+            <h3>Navigasi</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="layanan.html">Layanan</a></li>
+              <li><a href="harga.html">Harga</a></li>
+              <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Info Trade</h3>
+            <ul class="footer-links">
+              <li>World: <span class="mono">RANDOM WORLD</span></li>
+              <li>Jam: 08:00–22:00 WIB</li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Pembayaran</h3>
+            <ul class="footer-links">
+              <li>QRIS (Semua Bank)</li>
+              <li>BCA & Mandiri</li>
+              <li>DANA / OVO / GoPay</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 KazaPixel</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
