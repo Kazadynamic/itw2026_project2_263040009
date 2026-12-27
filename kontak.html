@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontak &amp; Pemesanan — KazaPixel</title>
+    <meta name="description" content="Hubungi admin KazaPixel atau isi formulir pemesanan Byte Coin Pixel Worlds." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a href="#konten-utama" class="skip-link">Loncat ke konten utama</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand" aria-label="KazaPixel Beranda">
+          <span class="brand-text">
+            <span class="brand-name">Kaza<span>Pixel</span></span>
+            <span class="brand-sub">Byte Coin Store</span>
+          </span>
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Buka atau tutup menu navigasi" />
+        <label for="nav-toggle" class="hamburger" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <nav class="nav-menu" aria-label="Navigasi Utama">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="layanan.html" class="nav-link">Layanan</a></li>
+            <li><a href="harga.html" class="nav-link">Harga</a></li>
+            <li><a href="kontak.html" class="nav-link active" aria-current="page">Kontak</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="konten-utama">
+      <section class="page-hero">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">Kontak</span>
+          </nav>
+          <h1 class="page-title">Kontak &amp; Pemesanan</h1>
+          <p class="page-lead">Isi detail pesanan Byte Coin di bawah ini atau langsung hubungi kanal resmi admin KazaPixel</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split-contact">
+          <address class="contact-address">
+            <div class="contact-card">
+              <span class="contact-card-label">WhatsApp Order</span>
+              <strong>+62 813-1354-0675</strong>
+              <a href="https://wa.me/6281313540675" target="_blank" rel="noopener noreferrer">Chat Admin via WhatsApp</a>
+            </div>
+
+            <div class="contact-card">
+              <span class="contact-card-label">Discord Community</span>
+              <strong>discord.gg/kazapixel</strong>
+              <p>Cek testimoni transaksi, update stok harian, dan ticket grosir</p>
+            </div>
+
+            <div class="contact-card">
+              <span class="contact-card-label">Email Toko</span>
+              <strong>order@kazapixel.id</strong>
+              <p>Untuk penawaran kerja sama, komplain, atau konfirmasi invoice</p>
+            </div>
+
+            <div class="contact-card">
+              <span class="contact-card-label">Lokasi Trade In-Game</span>
+              <strong class="mono">WORLD: RANDOM WORLD</strong>
+              <p>Jam buka: Setiap hari <time datetime="08:00">08:00</time>–<time datetime="22:00">22:00</time> WIB</p>
+            </div>
+          </address>
+
+          <form class="order-form" action="https://wa.me/6281313540675" method="get" target="_blank">
+            <fieldset>
+              <legend>Formulir Pesan Byte Coin</legend>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="nama">Nama / Panggilan</label>
+                  <input type="text" id="nama" name="nama" placeholder="Contoh: Dimas" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="whatsapp">Nomor WhatsApp</label>
+                  <input type="tel" id="whatsapp" name="whatsapp" placeholder="0812xxxxxxxx" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="ign">IGN Pixel Worlds</label>
+                  <input type="text" id="ign" name="ign" placeholder="Contoh: DimasBuilder" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="world">Nama World Pertemuan</label>
+                  <input type="text" id="world" name="world" placeholder="Contoh: KAZAPIXEL" required />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="paket">Pilih Paket Byte Coin</label>
+                <select id="paket" name="paket" required>
+                  <option value="">-- Pilih nominal BC --</option>
+                  <option value="10.000 BC - Rp 20.000">10.000 BC — Rp 20.000</option>
+                  <option value="50.000 BC - Rp 100.000">50.000 BC — Rp 100.000</option>
+                  <option value="100.000 BC - Rp 200.000">100.000 BC — Rp 200.000</option>
+                  <option value="250.000 BC - Rp 500.000">250.000 BC — Rp 500.000 (Terlaris)</option>
+                  <option value="500.000 BC - Rp 900.000">500.000 BC — Rp 900.000</option>
+                  <option value="1.000.000 BC - Rp 1.800.000">1.000.000 BC — Rp 1.800.000</option>
+                  <option value="Custom">Jumlah Custom (tulis di catatan)</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label>Metode Pengiriman</label>
+                <div class="radio-grid">
+                  <label class="radio-card">
+                    <input type="radio" name="metode" value="Face-to-Face Trade" checked />
+                    <span>
+                      <strong>Face-to-Face Trade</strong>
+                      <small>Ketemuan langsung di world</small>
+                    </span>
+                  </label>
+
+                  <label class="radio-card">
+                    <input type="radio" name="metode" value="PWE (Exchange)" />
+                    <span>
+                      <strong>Via PWE</strong>
+                      <small>Beli listing item di exchange</small>
+                    </span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="catatan">Catatan Tambahan (opsional)</label>
+                <textarea id="catatan" name="catatan" rows="4" placeholder="Tulis metode bayar pilihan (QRIS/BCA/DANA) atau jadwal online kamu..."></textarea>
+              </div>
+
+              <p class="form-note">Klik tombol di bawah untuk membuka WhatsApp dengan template pesan siap pakai, lalu lengkapi detail pesanan Anda di ruang chat.</p>
+
+              <a
+                href="https://wa.me/6281313540675?text=Halo%20Admin%20KazaPixel%2C%20saya%20ingin%20memesan%20Byte%20Coin%3A%0A%0A*Nama%3A*%20%0A*No.%20WhatsApp%3A*%20%0A*IGN%20Pixel%20Worlds%3A*%20%0A*World%20Pertemuan%3A*%20%0A*Paket%3A*%20%0A*Metode%20Kirim%3A*%20%0A*Catatan%3A*%20"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-full"
+              >
+                Kirim Pesanan Via WhatsApp
+              </a>
+            </fieldset>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a href="index.html" class="brand">
+              <span class="brand-text">
+                <span class="brand-name">Kaza<span>Pixel</span></span>
+                <span class="brand-sub">Byte Coin Store</span>
+              </span>
+            </a>
+            <p class="footer-desc">Toko independen jual beli Byte Coin untuk pemain Pixel Worlds di Indonesia. Transparan, cepat, dan ramah pemula</p>
+          </div>
+
+          <div class="footer-col">
+            <h3>Navigasi</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="layanan.html">Layanan</a></li>
+              <li><a href="harga.html">Harga</a></li>
+              <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Info Trade</h3>
+            <ul class="footer-links">
+              <li>World: <span class="mono">KAZAPIXEL</span></li>
+              <li>Jam: 08:00–22:00 WIB</li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Pembayaran</h3>
+            <ul class="footer-links">
+              <li>QRIS (Semua Bank)</li>
+              <li>BCA &amp; Mandiri</li>
+              <li>DANA / OVO / GoPay</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 KazaPixel</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
