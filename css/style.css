@@ -991,3 +991,99 @@ code {
   font-size: 0.95rem;
   max-width: 64ch;
 }
+
+/*  TABEL HARGA  */
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  margin-top: 1.75rem;
+}
+
+.price-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 560px;
+}
+
+.price-table caption {
+  text-align: left;
+  padding: 1.05rem 1.25rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--ink);
+  background: var(--surface-tint);
+  border-bottom: 1px solid var(--line);
+}
+
+.price-table th,
+.price-table td {
+  padding: 0.92rem 1.15rem;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.92rem;
+}
+
+.price-table thead th {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--surface);
+  border-bottom: 2px solid var(--ink);
+}
+
+.price-table thead th:nth-child(2),
+.price-table thead th:nth-child(3),
+.price-table thead th:nth-child(4),
+.price-table tbody td:nth-child(2),
+.price-table tbody td:nth-child(3),
+.price-table tbody td:nth-child(4) {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.price-table tbody tr:hover {
+  background: var(--surface-featured);
+}
+
+.price-table tbody tr:last-child td,
+.price-table tbody tr:last-child th {
+  border-bottom: none;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+.text-emerald {
+  color: var(--ok);
+  font-weight: 600;
+}
+
+.sticky-aside {
+  position: sticky;
+  top: 96px;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.payment-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+
+.payment-pill {
+  padding: 0.55rem 0.65rem;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-align: center;
+  color: var(--ink);
+}
