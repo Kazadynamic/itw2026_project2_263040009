@@ -848,3 +848,146 @@ code {
   background: rgba(255, 255, 255, 0.08);
   border-color: var(--surface);
 }
+
+/* ABOUT */
+.prose {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  color: var(--text-muted);
+  font-size: 1rem;
+  max-width: 66ch;
+}
+
+.prose h2 {
+  color: var(--ink);
+  font-size: 1.55rem;
+  margin-top: 0.65rem;
+}
+
+.prose strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.fact-box {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--ink);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+
+.fact-box h3 {
+  font-size: 1rem;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--ink);
+  padding-bottom: 0.75rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.fact-list {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.fact-list div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.9rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px dotted var(--line);
+}
+
+.fact-list div:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.fact-list dt {
+  color: var(--text-muted);
+}
+
+.fact-list dd {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--ink);
+  text-align: right;
+}
+
+.admin-avatar {
+  width: 46px;
+  height: 46px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.admin-head {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+/* FAQ  */
+.faq-list {
+  border-top: 1px solid var(--line-strong);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.2rem 0.25rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+  transition: color 0.16s ease;
+}
+
+.faq-item summary:hover {
+  color: var(--accent);
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  font-family: var(--font-mono);
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+}
+
+.faq-answer {
+  padding: 0 2rem 1.25rem 0.25rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  max-width: 64ch;
+}
